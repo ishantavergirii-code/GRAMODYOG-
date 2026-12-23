@@ -1,7 +1,12 @@
-# GRAMODYOG
+<div align="center">
+  
+  # GRAMODYOG
+  
+</div>
 
 <div align="center">
 
+  
 **A business idea exploration and coaching experience**
 
 Next.js demo for the GRAMODYOG group project wireframes
